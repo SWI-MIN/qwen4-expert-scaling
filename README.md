@@ -1,6 +1,6 @@
 # Can More Experts Make Qwen4 Smarter and Faster?
 
-[繁體中文](README.zh-TW.md) · [Paper](paper/paper.md) · [PDF](paper/paper.pdf) · [Methods](methodology/README.md) · [Reproduce the analysis](reproduction/README.md) · [Limitations](limitations.md)
+[繁體中文](README.zh-TW.md) · [Paper](paper/paper.md) · [PDF](paper/paper.pdf) · [Methods](methodology/README.md) · [Reproduce the analysis](reproduction/README.md) · [Limitations](limitations.md) · [Rebuild tasks and rerun inference](replay/README.md)
 
 **Top-12 solved 23 more of the same 1,000 items than Top-8. It took about eight extra minutes.** On one RTX 5080 with Qwen4-35B-A3B UD-IQ4_XS, shorter reasoning did not guarantee shorter waits. For example, D2 cut average reasoning by 23% but raised seconds per correct answer from 6.23 to 8.06.
 
@@ -31,6 +31,6 @@ Gray gives baseline accuracy (%). Colors and signed values show changes in perce
 
 **繁體中文關鍵字**　本地大語言模型 · 混合專家模型 · 啟用專家數量 · 固定與動態專家路由 · 思考預算 · 過度思考（雷霆大思考） · 長上下文推論
 
-[18 figures](figures/) · [Anonymous trial metrics](results/trials.csv) · [Full matrices](results/matrices/) · [References](paper/references.bib) · [Citation](CITATION.cff) · [Rights](RIGHTS.md) · [Release notes](CHANGELOG.md)
+[18 figures](figures/) · [Trial metrics](results/trials.csv) · [Full matrices](results/matrices/) · [References](paper/references.bib) · [Citation](CITATION.cff) · [Rights](RIGHTS.md) · [Release notes](CHANGELOG.md)
 
-A single-machine technical report with AI-assisted analysis and review. No external peer review. The public package supports numerical reanalysis. Original prompts, model responses and inference binaries are excluded.
+A single-machine technical report with AI-assisted analysis and review. No external peer review. The kit supports offline reanalysis and new runs. Rebuilding links trial IDs to tasks and seeds. Original responses, reasoning, weights and binaries are excluded. Original software uses [noncommercial MIT-NC](LICENSE-CODE.md).

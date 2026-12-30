@@ -1,0 +1,75 @@
+diff --git a/src/llama-graph.cpp b/src/llama-graph.cpp
+index 21967fd..7762559 100644
+--- a/src/llama-graph.cpp
++++ b/src/llama-graph.cpp
+@@ -1,4 +1,5 @@
+ #include "llama-graph.h"
++#include "router.hpp"
+ 
+ #include "llama-impl.h"
+ #include "llama-model.h"
+@@ -2574,10 +2575,25 @@ ggml_tensor * llm_graph_context::build_moe_ffn(
+         cb(weights, "ffn_moe_weights_softmax", il);
+     }
+ 
++    ggml_tensor * q4active = nullptr;
+     if (norm_w) {
+         weights = ggml_reshape_2d(ctx0, weights, n_expert_used, n_tokens);
+ 
+-        ggml_tensor * weights_sum = ggml_sum_rows(ctx0, weights); // [1, n_tokens]
++        // Q4 research: argsort_top_k is a descending view. Only the denominator changes.
++        ggml_tensor * denominator = weights;
++        if (arch == LLM_ARCH_QWEN4EXP) {
++            const char * opt = std::getenv("Q4_TOKEN_ALPHA");
++            const bool alpha = opt && opt[0] == '1';
++            if (alpha && n_expert_used > 8) {
++                denominator = ggml_cont(ctx0, ggml_view_2d(ctx0, weights, 8, n_tokens, weights->nb[1], 0));
++            }
++            if (il==0 || il==39) {
++                LLAMA_LOG_INFO("Q4_GRAPH layer=%d k=%lld denom=%lld alpha=%d tokens=%lld\n",
++                    il, (long long)selected_experts->ne[0], (long long)denominator->ne[0],
++                    (int)alpha, (long long)n_tokens);
++            }
++        }
++        ggml_tensor * weights_sum = ggml_sum_rows(ctx0, denominator);
+         cb(weights_sum, "ffn_moe_weights_sum", il);
+ 
+         if (arch == LLM_ARCH_DEEPSEEK41) {
+@@ -2603,6 +2619,17 @@ ggml_tensor * llm_graph_context::build_moe_ffn(
+ 
+     //call early so that topk-moe can be used
+     ggml_build_forward_expand(gf, weights);
++    // Preserve CUDA's original fused top-k and normalization path. Read only
++    // the original logits and the finished weights, never a fused intermediate.
++    if (arch==LLM_ARCH_QWEN4EXP && std::getenv("Q4_ROUTE") && n_tokens>0) {
++        GGML_ASSERT(norm_w && gating_op==LLAMA_EXPERT_GATING_FUNC_TYPE_SOFTMAX && !exp_probs_b);
++        GGML_ASSERT(w_scale==0.0f || w_scale==1.0f);
++        const int row = il + (ubatch.n_tokens==1 ? 40 : 0);
++        q4active=ggml_map_custom2(ctx0,ggml_reshape_2d(ctx0,weights,n_expert_used,n_tokens),
++                      logits,q4route::route,1,(void *)(intptr_t)row);
++        weights=ggml_reshape_3d(ctx0,q4active,1,n_expert_used,n_tokens);
++        ggml_build_forward_expand(gf, weights);
++    }
+ 
+     // benchmark only: the expert GEMMs use random ids, the router above is not changed
+     if (cparams.moe_random_routing && n_expert == hparams.n_expert && n_expert_used <= hparams.n_expert_used_max() && n_tokens <= ubatch.n_tokens) {
+@@ -2622,7 +2649,7 @@ ggml_tensor * llm_graph_context::build_moe_ffn(
+     ggml_build_forward_expand(gf, cur);
+ 
+     // the experts of host-resident layers may be read from the MoE cache (see llama_moe_cache::build_lookup)
+-    const llama_moe_cache_lookup cache = moe_cache == nullptr ? llama_moe_cache_lookup{} :
++    llama_moe_cache_lookup cache = moe_cache == nullptr ? llama_moe_cache_lookup{} :
+         moe_cache->build_lookup(*this, { il, up_exps, gate_exps, down_exps, gate_up_exps, weight_before_ffn, up_exps_b || gate_exps_b || gate_up_exps_b }, selected_experts);
+ 
+     cur = ggml_reshape_3d(ctx0, cur, n_embd, 1, n_tokens);
+@@ -2785,6 +2812,10 @@ ggml_tensor * llm_graph_context::build_moe_ffn(
+         return experts;
+     };
+ 
++    if(q4active && ubatch.n_tokens==1 && n_tokens==1 && cache.slots && std::getenv("Q4_SKIP")){
++        cache.slots=ggml_map_custom2(ctx0,cache.slots,q4active,q4route::skip,1,(void *)(intptr_t)il);
++        if(cache.slots_miss)cache.slots_miss=ggml_map_custom2(ctx0,cache.slots_miss,q4active,q4route::skip,1,(void *)(intptr_t)il);
++    }
+     ggml_tensor * experts = cache.slots == nullptr ?
+         build_experts(cur, selected_experts, nullptr, true) :
+         moe_cache->build_experts(*this, cache, cur, selected_experts,

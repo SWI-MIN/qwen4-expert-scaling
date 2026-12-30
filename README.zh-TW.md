@@ -1,6 +1,6 @@
 # 增加專家能讓 Qwen4 更聰明、更快嗎？
 
-[English](README.md) · [完整論文](paper/paper.zh-TW.md) · [PDF](paper/paper.zh-TW.pdf) · [研究方法](methodology/README.zh-TW.md) · [重算步驟](reproduction/README.zh-TW.md) · [限制](limitations.zh-TW.md)
+[English](README.md) · [完整論文](paper/paper.zh-TW.md) · [PDF](paper/paper.zh-TW.pdf) · [研究方法](methodology/README.zh-TW.md) · [重算步驟](reproduction/README.zh-TW.md) · [限制](limitations.zh-TW.md) · [重建題庫與重跑實驗](replay/README.zh-TW.md)
 
 **同樣 1,000 道題，Top-12 比 Top-8 多答對 23 題，多花約 8 分鐘。** 在單張 RTX 5080 上運行 Qwen4-35B-A3B UD-IQ4_XS，思考變短不保證等待變短。D2 的平均思考量減少約 23%，每正解卻從 6.23 增至 8.06 秒。
 
@@ -31,6 +31,6 @@
 
 **Keywords**　Qwen4-35B-A3B · Mixture of Experts (MoE) · inference-time expert scaling · fixed and dynamic Top-K routing · Token Alpha · reasoning budget · overthinking · long-context inference
 
-[18 張圖](figures/) · [匿名逐次數值](results/trials.csv) · [完整矩陣](results/matrices/) · [文獻](paper/references.bib) · [引用](CITATION.cff) · [權利說明](RIGHTS.md) · [版本紀錄](CHANGELOG.md)
+[18 張圖](figures/) · [逐次數值](results/trials.csv) · [完整矩陣](results/matrices/) · [文獻](paper/references.bib) · [引用](CITATION.cff) · [權利說明](RIGHTS.md) · [版本紀錄](CHANGELOG.md)
 
-單機技術研究報告，由 AI 協助統計與審閱，未經外部同儕審查。公開包支援數值重算，未提供原題、模型輸出或推論執行檔。
+單機技術研究報告，由 AI 協助統計與審閱，未經外部同儕審查。公開套件支援離線重算與重建實驗。重建後可將逐題編號對回題目和種子。原始作答、思考、權重及推論執行檔未公開。自有程式採用 [MIT-NC 非商用授權](LICENSE-CODE.md)。

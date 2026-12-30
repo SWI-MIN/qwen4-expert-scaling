@@ -1,11 +1,15 @@
-# Attribution and scope of release
+# Rights and attribution
 
-SWI-MIN publishes this technical report and numerical observations for public inspection. This release grants no additional license for the original writing, figures, code or data. Please cite [the report](CITATION.cff) when discussing the findings.
+SWI-MIN licenses its original replay and reanalysis software, including the replay recipe and schedule, under [project-specific MIT-NC](LICENSE-CODE.md). Commercial use requires prior written permission. The restriction differs from [standard MIT](https://opensource.org/license/mit) and falls outside the [Open Source Definition](https://opensource.org/osd).
 
-The model, datasets, runtimes and cited works remain with their respective rights holders. [Source metadata](results/sources.json) reproduces recorded upstream license labels for provenance only. Check the original source and terms for any intended use. No model weights, dataset text, vendor code, raw prompts or responses are distributed.
+The [upstream MIT notice](replay/engine/LICENSE.llama.cpp) applies to llama.cpp portions of the patches. [Third-party sources](replay/THIRD_PARTY.md) retain their own terms. The kit includes generators, templates and scoring logic. It omits the upstream dataset files, weights, binaries, private logs, original model answers and reasoning. Rebuilding public tasks makes the numeric trial identifiers linkable to tasks and seeds.
 
-## 署名與公開範圍
+SWI-MIN makes the paper, figures, documentation and recorded data available for inspection without an additional license to those materials. Please [cite the report](CITATION.cff).
 
-SWI-MIN 公開技術報告與數值觀察供查閱。此版本未為原創文字、圖表、程式或數據另行授權。討論成果請引用[報告](CITATION.cff)。
+## 權利與署名
 
-模型、題庫、推論引擎與引述作品由各權利人保有權利。[題源資訊](results/sources.json)僅記載來源標籤，使用時請核對上游條款。未散布權重、題庫原文、第三方程式、原始提示或輸出。
+自有重現及重算程式、重建配方與載入排程採用[本專案 MIT-NC](LICENSE-CODE.md)。商用須事先取得 SWI-MIN 書面許可。此授權與標準 MIT 有別，含非商用限制。
+
+補丁中的 llama.cpp 原有部分保留[上游 MIT 聲明](replay/engine/LICENSE.llama.cpp)。[第三方來源](replay/THIRD_PARTY.md)各有其條款。公開套件含生成器、模板與評分邏輯，不含上游題庫檔、權重、執行檔、私人紀錄、原始作答和思考。重建公開題目後可將逐題數值代號對回題目及種子。
+
+論文、圖表、說明文件及歷史數據仍供查閱，不另行授權。討論成果時請[引用報告](CITATION.cff)。

@@ -1,0 +1,24 @@
+{
+  "history_positions": [
+    354,
+    1009,
+    927,
+    1054,
+    1021,
+    255
+  ],
+  "stronger_mutants": [
+    "confirm-02-0-063"
+  ],
+  "digests": {
+    "sealed": "3f82cdbbededd586f7f06897d764a37279c6b9d60cacb8f130546980b86cd96b",
+    "think": "23ef6c334ae50dc719ab2a281d51426a834afbdcc9fbaa1485d06f4f31a7ce8c",
+    "cal": "a2599369fc7fd275ae28b6e9ca11cea5e9191dda9df4c677955189778de28ffd",
+    "main": "a3e30a8fdec4c94ac238d3d58ab20761b7f5006082642038fdb902e7899066f8",
+    "confirm": "ae98d801f15cfcd87e8005bc5947b6426311cddade107723bf283fc275aa6f90",
+    "historical": "089742fde67f117ef0563f3b1cd7fa682242ae985f92b0d5640ba346b5390c17",
+    "pressure": "b930df0fa25f932f0e4378afe753df8b8107742f2ab72aff9c4c263bc10cfb60"
+  },
+  "repeat_digest": "f47823b1cb3618e7484b357ffcaa56eaf0dcbace80f8a2b8ce919997fe925aee",
+  "load_sha256": "1e3a2962856ff14866b84a9d5e27af856f71f88837c6d53084919d07a2579d9d"
+}

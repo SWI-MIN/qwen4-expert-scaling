@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.env
+.env.*
+*.gguf
+*.response.gz
+*.json.gz
+*.jsonl
+*.npz
+*.log
+*.so*
+/replay/run/
+/replay/bank/
+/replay/engine/build/

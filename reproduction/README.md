@@ -1,6 +1,6 @@
 # Reanalyze the release
 
-[繁體中文](README.zh-TW.md) · [Methods](../methodology/README.md)
+[繁體中文](README.zh-TW.md) · [Methods](../methodology/README.md) · [Rebuild tasks and rerun inference](../replay/README.md)
 
 From a clean checkout on Linux, use Python 3.10+ and NumPy 2.2.6 for the final step. If needed, install the pinned package in a separate environment with `python3 -m pip install numpy==2.2.6`. Run with assertions enabled.
 
@@ -21,4 +21,4 @@ The first command checks release integrity. The next two overwrite the five deri
 - **matrices/** contains six frozen sets of 5.1 scores, 5.2 paired changes and 5.3 costs. Folder 23 recombines 2 and 3, adding no new trials. K08 means Top-8, K16A means Top-16+A. Strategy follows the underscore. Domain 0 and difficulty −1 aggregate all. Blank means unavailable. In 5.1, flips count items with mixed outcomes *within the split*. Paired macro uses the intersection across all profiles in that table, which can shrink to the basic tier. In 5.2, delta_tokens and delta_seconds are means of subject minus reference for generated tokens and response seconds. Family limits resample families within strata. In 5.3, very_long and severe thresholds are >16K and >32K. Wasted means wrong above 16K. Rescue denominators require a stock context failure.
 - **sources.csv** counts items once in each of main, think and sealed using natural stock. he/mb = EvalPlus, gs = GSM8K, all/pro = MMLU variants, bf/live = offline BFCL-derived subsets, tw = TMMLU+, local = generated or transformed tasks. See **sources.json** for origin metadata, **timing.json** for aggregate background flags and the [methods](../methodology/README.md) for remaining files.
 
-The [paper](../paper/paper.md) distinguishes confirmatory from exploratory comparisons. Exact prompts, decoded reasoning, raw responses, runner, modified backend and private logs are not distributed. This release supports recomputation from recorded grades, not inference replay.
+The [paper](../paper/paper.md) distinguishes confirmatory from exploratory comparisons. The [replay kit](../replay/README.md) reconstructs tasks for fresh inference. Original responses, reasoning and private logs remain unavailable.

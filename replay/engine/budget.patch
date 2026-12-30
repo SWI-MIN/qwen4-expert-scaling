@@ -1,0 +1,25 @@
+diff --git a/common/sampling.cpp b/common/sampling.cpp
+index 078bfd9..ac93812 100644
+--- a/common/sampling.cpp
++++ b/common/sampling.cpp
+@@ -1,3 +1,4 @@
++#include <cstdlib>
+ #include "sampling.h"
+ 
+ #include "common.h"
+@@ -328,6 +329,15 @@ struct common_sampler * common_sampler_init(
+             params.reasoning_budget_forced,
+             params.reasoning_budget_tokens < 0 ? INT_MAX : params.reasoning_budget_tokens);
+ 
++        // Raw /completion already includes the Qwen4 <think> token at the end of its prompt.
++        // Supply the marker only to the reasoning sampler, never to the model or penalty chain.
++        if (std::getenv("Q4_STUDY_PREFILLED_THINK") && prefill_tokens.empty() &&
++            params.reasoning_budget_tokens > 0 && !params.reasoning_budget_forced.empty()) {
++            for (const auto token : params.reasoning_budget_start) {
++                llama_sampler_accept(rbudget, token);
++            }
++            LOG_INF("Q4_STUDY_PREFILLED_THINK budget=%d\n", params.reasoning_budget_tokens);
++        }
+         for (const auto & token : prefill_tokens) {
+             llama_sampler_accept(rbudget, token);
+             LOG_DBG("%s: reasoning-budget accepted prefill token (%d)\n", __func__, token);
