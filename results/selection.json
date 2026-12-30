@@ -1,0 +1,97 @@
+{
+  "keep": [
+    "K08",
+    "K12",
+    "D2",
+    "K16"
+  ],
+  "roles": [
+    "baseline",
+    "overall",
+    "efficiency",
+    "fixed_data"
+  ],
+  "metrics": {
+    "K08": {
+      "core": 0.8475,
+      "work": 0.8925,
+      "fresh": 0.88,
+      "stability": 0.935,
+      "speed": 1.0,
+      "knowledge": 0.84,
+      "total": 89.10000000000001,
+      "tail_share": 0.07635855369035932,
+      "c10": 0.98,
+      "seconds": 6.231495399479694,
+      "wasted": 0
+    },
+    "D7": {
+      "core": 0.905,
+      "work": 0.89,
+      "fresh": 0.915,
+      "stability": 0.92,
+      "speed": 0.7109036937804912,
+      "knowledge": 0.855,
+      "total": 88.43403693780492,
+      "tail_share": 0.09162954807034462,
+      "c10": 0.94,
+      "seconds": 8.7655971603431,
+      "wasted": 0
+    },
+    "K12": {
+      "core": 0.8975,
+      "work": 0.9075,
+      "fresh": 0.905,
+      "stability": 0.909,
+      "speed": 0.9399626084272786,
+      "knowledge": 0.825,
+      "total": 90.33462608427278,
+      "tail_share": 0.19603427574223636,
+      "c10": 0.98,
+      "seconds": 6.629514135574045,
+      "wasted": 2
+    },
+    "D2": {
+      "core": 0.8825,
+      "work": 0.9025,
+      "fresh": 0.84,
+      "stability": 0.915,
+      "speed": 0.7728518220797015,
+      "knowledge": 0.825,
+      "total": 86.90351822079703,
+      "tail_share": 0.03899825447599349,
+      "c10": 0.99,
+      "seconds": 8.06298855932187,
+      "wasted": 0
+    },
+    "D3": {
+      "core": 0.9,
+      "work": 0.8925000000000001,
+      "fresh": 0.88,
+      "stability": 0.9295,
+      "speed": 0.6581564474359028,
+      "knowledge": 0.835,
+      "total": 87.14906447435902,
+      "tail_share": 0.12821025625605967,
+      "c10": 0.95,
+      "seconds": 9.4681065934351,
+      "wasted": 1
+    },
+    "K16": {
+      "core": 0.9075,
+      "work": 0.88,
+      "fresh": 0.9,
+      "stability": 0.914,
+      "speed": 0.8953664690665895,
+      "knowledge": 0.825,
+      "total": 89.61366469066589,
+      "tail_share": 0.12306043999173495,
+      "c10": 0.92,
+      "seconds": 6.959714948870004,
+      "wasted": 2
+    }
+  },
+  "version": "20261229-four",
+  "validation_pairs": 200,
+  "validation_total": 2400
+}

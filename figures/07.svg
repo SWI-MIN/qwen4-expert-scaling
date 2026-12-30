@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 317" width="1040" height="317" font-family="Arial, sans-serif"><title>Alpha vs the same K without calibration</title>
+<rect x="0" y="0" width="1040" height="317" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="317" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  07</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Alpha vs the same K without calibration</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">Paired difference in percentage points. * Top-16 uses only 400 basic items. All others use 1,000.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<text x="205.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">-7</text>
+<text x="840.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">0</text>
+<text x="35" y="150" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-10</text>
+<rect x="205" y="143" width="635" height="2" fill="#e8eef3"/>
+<rect x="622.2857142857142" y="139" width="217.71428571428578" height="10" fill="#ad4029"/>
+<circle cx="622.2857142857142" cy="144" r="7" fill="#ad4029"/>
+<text x="998" y="150" fill="#ad4029" font-size="19" font-weight="700" text-anchor="end">-2.40 pp</text>
+<text x="35" y="185" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-12</text>
+<rect x="205" y="178" width="635" height="2" fill="#e8eef3"/>
+<rect x="540.6428571428571" y="174" width="299.3571428571429" height="10" fill="#ad4029"/>
+<circle cx="540.6428571428571" cy="179" r="7" fill="#ad4029"/>
+<text x="998" y="185" fill="#ad4029" font-size="19" font-weight="700" text-anchor="end">-3.30 pp</text>
+<text x="35" y="220" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-16 *</text>
+<rect x="205" y="213" width="635" height="2" fill="#e8eef3"/>
+<rect x="273.0357142857143" y="209" width="566.9642857142858" height="10" fill="#ad4029"/>
+<circle cx="273.0357142857143" cy="214" r="7" fill="#ad4029"/>
+<text x="998" y="220" fill="#ad4029" font-size="19" font-weight="700" text-anchor="end">-6.25 pp</text>
+<text x="35" y="255" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-20</text>
+<rect x="205" y="248" width="635" height="2" fill="#e8eef3"/>
+<rect x="422.7142857142858" y="244" width="417.2857142857142" height="10" fill="#ad4029"/>
+<circle cx="422.7142857142858" cy="249" r="7" fill="#ad4029"/>
+<text x="998" y="255" fill="#ad4029" font-size="19" font-weight="700" text-anchor="end">-4.60 pp</text>
+<text x="35" y="290" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-24</text>
+<rect x="205" y="283" width="635" height="2" fill="#e8eef3"/>
+<rect x="749.2857142857143" y="279" width="90.71428571428567" height="10" fill="#ad4029"/>
+<circle cx="749.2857142857143" cy="284" r="7" fill="#ad4029"/>
+<text x="998" y="290" fill="#ad4029" font-size="19" font-weight="700" text-anchor="end">-1.00 pp</text>
+</svg>

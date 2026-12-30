@@ -1,0 +1,116 @@
+{
+  "D1": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 9878.793456295214,
+    "unflagged_seconds": 9878.793456295214
+  },
+  "D2": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 8291.654656182945,
+    "unflagged_seconds": 8291.654656182945
+  },
+  "D3": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 9564.17628468774,
+    "unflagged_seconds": 9564.17628468774
+  },
+  "D4": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 8475.736036888673,
+    "unflagged_seconds": 8475.736036888673
+  },
+  "D5": {
+    "all_n": 1200,
+    "unflagged_n": 1199,
+    "all_seconds": 8637.116787899111,
+    "unflagged_seconds": 8602.786596106103
+  },
+  "D6": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 9375.21404550597,
+    "unflagged_seconds": 9375.21404550597
+  },
+  "D7": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 9035.511073457135,
+    "unflagged_seconds": 9035.511073457135
+  },
+  "D8": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 10052.870206442749,
+    "unflagged_seconds": 10052.870206442749
+  },
+  "K08": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 6202.7652674522105,
+    "unflagged_seconds": 6202.7652674522105
+  },
+  "K10": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 5829.65364214532,
+    "unflagged_seconds": 5829.65364214532
+  },
+  "K10A": {
+    "all_n": 1200,
+    "unflagged_n": 1182,
+    "all_seconds": 5766.430027917493,
+    "unflagged_seconds": 5726.5499677454645
+  },
+  "K12": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 6623.146175702976,
+    "unflagged_seconds": 6623.146175702976
+  },
+  "K12A": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 5523.556057177106,
+    "unflagged_seconds": 5523.556057177106
+  },
+  "K16": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 6988.092226141656,
+    "unflagged_seconds": 6988.092226141656
+  },
+  "K16A": {
+    "all_n": 400,
+    "unflagged_n": 388,
+    "all_seconds": 693.7787914239307,
+    "unflagged_seconds": 665.5955055199156
+  },
+  "K20": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 31618.822739291863,
+    "unflagged_seconds": 31618.822739291863
+  },
+  "K20A": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 6120.284124005586,
+    "unflagged_seconds": 6120.284124005586
+  },
+  "K24": {
+    "all_n": 1200,
+    "unflagged_n": 1185,
+    "all_seconds": 38695.30989746479,
+    "unflagged_seconds": 38665.54988526474
+  },
+  "K24A": {
+    "all_n": 1200,
+    "unflagged_n": 1200,
+    "all_seconds": 7318.3071226190805,
+    "unflagged_seconds": 7318.3071226190805
+  }
+}

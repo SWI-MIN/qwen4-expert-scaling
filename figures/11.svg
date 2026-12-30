@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 447" width="1040" height="447" font-family="Arial, sans-serif"><title>Accuracy and time per correct answer</title>
+<rect x="0" y="0" width="1040" height="447" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="447" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  11</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Accuracy and time per correct answer</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">18 profiles. Accuracy (%) vs seconds per correct (log). Teal = non-dominated points.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<rect x="93" y="382" width="865" height="1" fill="#e8eef3"/>
+<text x="42" y="388" fill="#142f46" font-size="19" font-weight="500" text-anchor="start">82</text>
+<rect x="93" y="314" width="865" height="1" fill="#e8eef3"/>
+<text x="42" y="320" fill="#142f46" font-size="19" font-weight="500" text-anchor="start">84</text>
+<rect x="93" y="246" width="865" height="1" fill="#e8eef3"/>
+<text x="42" y="252" fill="#142f46" font-size="19" font-weight="500" text-anchor="start">86</text>
+<rect x="93" y="178" width="865" height="1" fill="#e8eef3"/>
+<text x="42" y="184" fill="#142f46" font-size="19" font-weight="500" text-anchor="start">88</text>
+<rect x="93" y="110" width="865" height="1" fill="#e8eef3"/>
+<text x="42" y="116" fill="#142f46" font-size="19" font-weight="500" text-anchor="start">90</text>
+<rect x="93.0" y="110" width="1" height="280" fill="#e8eef3"/>
+<text x="93.0" y="419" fill="#445e70" font-size="18" font-weight="500" text-anchor="middle">5</text>
+<rect x="214.51696540688403" y="110" width="1" height="280" fill="#e8eef3"/>
+<text x="214.51696540688403" y="419" fill="#445e70" font-size="18" font-weight="500" text-anchor="middle">7</text>
+<rect x="343.33013959129084" y="110" width="1" height="280" fill="#e8eef3"/>
+<text x="343.33013959129084" y="419" fill="#445e70" font-size="18" font-weight="500" text-anchor="middle">10</text>
+<rect x="489.76388405248855" y="110" width="1" height="280" fill="#e8eef3"/>
+<text x="489.76388405248855" y="419" fill="#445e70" font-size="18" font-weight="500" text-anchor="middle">15</text>
+<rect x="593.6602791825817" y="110" width="1" height="280" fill="#e8eef3"/>
+<text x="593.6602791825817" y="419" fill="#445e70" font-size="18" font-weight="500" text-anchor="middle">20</text>
+<rect x="740.0940236437793" y="110" width="1" height="280" fill="#e8eef3"/>
+<text x="740.0940236437793" y="419" fill="#445e70" font-size="18" font-weight="500" text-anchor="middle">30</text>
+<rect x="843.9904187738726" y="110" width="1" height="280" fill="#e8eef3"/>
+<text x="843.9904187738726" y="419" fill="#445e70" font-size="18" font-weight="500" text-anchor="middle">40</text>
+<rect x="924.5787237053844" y="110" width="1" height="280" fill="#e8eef3"/>
+<text x="924.5787237053844" y="419" fill="#445e70" font-size="18" font-weight="500" text-anchor="middle">50</text>
+<circle cx="172.5174488996641" cy="232.3999999999998" r="6" fill="#445e70"/>
+<text x="109.51744889966409" y="238.3999999999998" fill="#142f46" font-size="17" font-weight="700" text-anchor="start">Top-8</text>
+<circle cx="142.19065503768405" cy="198.3999999999998" r="6" fill="#007769"/>
+<text x="102.19065503768405" y="185.3999999999998" fill="#142f46" font-size="17" font-weight="700" text-anchor="start">Top-10</text>
+<circle cx="158.47450426877293" cy="280.0" r="6" fill="#445e70"/>
+<circle cx="194.87812031600805" cy="154.1999999999999" r="6" fill="#007769"/>
+<text x="149.87812031600805" y="140.1999999999999" fill="#142f46" font-size="17" font-weight="700" text-anchor="start">Top-12</text>
+<circle cx="132.7964103210275" cy="266.3999999999998" r="6" fill="#007769"/>
+<text x="104.79641032102751" y="312.3999999999998" fill="#142f46" font-size="17" font-weight="700" text-anchor="start">Top-12+A</text>
+<circle cx="212.4325405157056" cy="178.0" r="6" fill="#445e70"/>
+<circle cx="766.042069991714" cy="215.3999999999998" r="6" fill="#445e70"/>
+<text x="772.042069991714" y="201.3999999999998" fill="#142f46" font-size="17" font-weight="700" text-anchor="start">Top-20</text>
+<circle cx="181.88338393806583" cy="371.80000000000007" r="6" fill="#445e70"/>
+<circle cx="820.0779901234749" cy="320.80000000000007" r="6" fill="#445e70"/>
+<text x="826.0779901234749" y="306.80000000000007" fill="#142f46" font-size="17" font-weight="700" text-anchor="start">Top-24</text>
+<circle cx="246.88281565882716" cy="354.80000000000007" r="6" fill="#445e70"/>
+<circle cx="334.25721671772993" cy="167.8000000000001" r="6" fill="#445e70"/>
+<circle cx="265.5742388449595" cy="181.3999999999998" r="6" fill="#445e70"/>
+<circle cx="323.5910707169695" cy="164.3999999999998" r="6" fill="#445e70"/>
+<circle cx="281.1613926001032" cy="225.6000000000002" r="6" fill="#445e70"/>
+<circle cx="291.9832881403003" cy="161.0" r="6" fill="#445e70"/>
+<circle cx="324.96667191385995" cy="235.8000000000001" r="6" fill="#445e70"/>
+<circle cx="295.74845899936395" cy="147.3999999999998" r="6" fill="#007769"/>
+<text x="282.74845899936395" y="133.3999999999998" fill="#142f46" font-size="17" font-weight="700" text-anchor="start">D7</text>
+<circle cx="344.617686665336" cy="205.1999999999999" r="6" fill="#445e70"/>
+</svg>

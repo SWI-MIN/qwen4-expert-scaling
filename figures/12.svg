@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 343" width="1040" height="343" font-family="Arial, sans-serif"><title>Reasoning length: median and upper tail</title>
+<rect x="0" y="0" width="1040" height="343" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="343" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  12</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Reasoning length: median and upper tail</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">Thinking tokens by percentile, rounded. Darker shading emphasizes larger values within each column.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<text x="288.66666666666663" y="121" fill="#445e70" font-size="18" font-weight="700" text-anchor="middle">Median</text>
+<text x="574.0" y="121" fill="#445e70" font-size="18" font-weight="700" text-anchor="middle">P95</text>
+<text x="859.3333333333333" y="121" fill="#445e70" font-size="18" font-weight="700" text-anchor="middle">P99</text>
+<text x="34" y="151" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-8</text>
+<rect x="146.0" y="129" width="283.3333333333333" height="31" fill="#007769"/>
+<text x="288.66666666666663" y="151" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">132</text>
+<rect x="431.3333333333333" y="129" width="283.3333333333333" height="31" fill="#007769"/>
+<text x="574.0" y="151" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">2122</text>
+<rect x="716.6666666666666" y="129" width="283.3333333333333" height="31" fill="#0e7e71"/>
+<text x="859.3333333333333" y="151" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">9547</text>
+<text x="34" y="184" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-12</text>
+<rect x="146.0" y="162" width="283.3333333333333" height="31" fill="#20877b"/>
+<text x="288.66666666666663" y="184" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">115</text>
+<rect x="431.3333333333333" y="162" width="283.3333333333333" height="31" fill="#329186"/>
+<text x="574.0" y="184" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">1695</text>
+<rect x="716.6666666666666" y="162" width="283.3333333333333" height="31" fill="#007769"/>
+<text x="859.3333333333333" y="184" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">10120</text>
+<text x="34" y="217" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-16</text>
+<rect x="146.0" y="195" width="283.3333333333333" height="31" fill="#258a7f"/>
+<text x="288.66666666666663" y="217" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">112</text>
+<rect x="431.3333333333333" y="195" width="283.3333333333333" height="31" fill="#298c81"/>
+<text x="574.0" y="217" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">1767</text>
+<rect x="716.6666666666666" y="195" width="283.3333333333333" height="31" fill="#349287"/>
+<text x="859.3333333333333" y="217" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">7981</text>
+<text x="34" y="250" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">D2</text>
+<rect x="146.0" y="228" width="283.3333333333333" height="31" fill="#118073"/>
+<text x="288.66666666666663" y="250" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">123</text>
+<rect x="431.3333333333333" y="228" width="283.3333333333333" height="31" fill="#3c968b"/>
+<text x="574.0" y="250" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">1607</text>
+<rect x="716.6666666666666" y="228" width="283.3333333333333" height="31" fill="#439a8f"/>
+<text x="859.3333333333333" y="250" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">7382</text>
+<text x="34" y="283" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">D3</text>
+<rect x="146.0" y="261" width="283.3333333333333" height="31" fill="#118073"/>
+<text x="288.66666666666663" y="283" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">123</text>
+<rect x="431.3333333333333" y="261" width="283.3333333333333" height="31" fill="#2b8d82"/>
+<text x="574.0" y="283" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">1750</text>
+<rect x="716.6666666666666" y="261" width="283.3333333333333" height="31" fill="#2a8d81"/>
+<text x="859.3333333333333" y="283" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">8379</text>
+<text x="34" y="316" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">D7</text>
+<rect x="146.0" y="294" width="283.3333333333333" height="31" fill="#138174"/>
+<text x="288.66666666666663" y="316" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">122</text>
+<rect x="431.3333333333333" y="294" width="283.3333333333333" height="31" fill="#4a9d94"/>
+<text x="574.0" y="316" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">1485</text>
+<rect x="716.6666666666666" y="294" width="283.3333333333333" height="31" fill="#288c80"/>
+<text x="859.3333333333333" y="316" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">8480</text>
+</svg>

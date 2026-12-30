@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 231" width="1040" height="231" font-family="Arial, sans-serif"><title>From discovery to a stress check</title>
+<rect x="0" y="0" width="1040" height="231" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="231" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  04</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">From discovery to a stress check</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">19 profiles entered. One withdrew after basic items. Counts per complete profile.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<rect x="34" y="112" width="225" height="96" fill="#e8eef3"/>
+<text x="46" y="149" fill="#142f46" font-size="22" font-weight="700" text-anchor="start">Main / 18</text>
+<text x="46" y="184" fill="#445e70" font-size="18" font-weight="500" text-anchor="start">1,000 + 200 retests</text>
+<text x="262" y="164" fill="#007769" font-size="30" font-weight="500" text-anchor="start">›</text>
+<rect x="282" y="112" width="225" height="96" fill="#e8eef3"/>
+<text x="294" y="149" fill="#142f46" font-size="22" font-weight="700" text-anchor="start">Budget / 6</text>
+<text x="294" y="184" fill="#445e70" font-size="18" font-weight="500" text-anchor="start">(180 + 6) × 2</text>
+<text x="510" y="164" fill="#007769" font-size="30" font-weight="500" text-anchor="start">›</text>
+<rect x="530" y="112" width="225" height="96" fill="#e8eef3"/>
+<text x="542" y="149" fill="#142f46" font-size="22" font-weight="700" text-anchor="start">Held out / 6</text>
+<text x="542" y="184" fill="#445e70" font-size="18" font-weight="500" text-anchor="start">200 items × 2</text>
+<text x="758" y="164" fill="#007769" font-size="30" font-weight="500" text-anchor="start">›</text>
+<rect x="778" y="112" width="225" height="96" fill="#d7f1ea"/>
+<text x="790" y="149" fill="#142f46" font-size="22" font-weight="700" text-anchor="start">Pressure / 4</text>
+<text x="790" y="184" fill="#445e70" font-size="18" font-weight="500" text-anchor="start">6 families × 3 sizes</text>
+</svg>

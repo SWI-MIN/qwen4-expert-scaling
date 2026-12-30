@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 247" width="1040" height="247" font-family="Arial, sans-serif"><title>Four prompts account for most of the time saved</title>
+<rect x="0" y="0" width="1040" height="247" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="247" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  13</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Four prompts account for most of the time saved</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">Exploratory subset with at least one natural run above 16,384 thinking tokens. Six profiles per item.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<text x="205.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">0</text>
+<text x="840.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">100</text>
+<text x="35" y="150" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Item share</text>
+<rect x="205" y="143" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="139" width="14.111111111111114" height="10" fill="#007769"/>
+<circle cx="219.11111111111111" cy="144" r="7" fill="#007769"/>
+<text x="998" y="150" fill="#007769" font-size="19" font-weight="700" text-anchor="end">2.2%</text>
+<text x="35" y="185" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">High time</text>
+<rect x="205" y="178" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="174" width="339.93205070600175" height="10" fill="#007769"/>
+<circle cx="544.9320507060017" cy="179" r="7" fill="#007769"/>
+<text x="998" y="185" fill="#007769" font-size="19" font-weight="700" text-anchor="end">53.5%</text>
+<text x="35" y="220" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Net saving</text>
+<rect x="205" y="213" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="209" width="604.3651303066453" height="10" fill="#007769"/>
+<circle cx="809.3651303066453" cy="214" r="7" fill="#007769"/>
+<text x="998" y="220" fill="#007769" font-size="19" font-weight="700" text-anchor="end">95.2%</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 352" width="1040" height="352" font-family="Arial, sans-serif"><title>Fixed K peaks at 12 in the main sample</title>
+<rect x="0" y="0" width="1040" height="352" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="352" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  05</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Fixed K peaks at 12 in the main sample</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">Accuracy (%) on 1,000 items each. Origin is Top-8 at 86.4%.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<text x="205.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">83</text>
+<text x="513.428571428572" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">86.4</text>
+<text x="840.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">90</text>
+<text x="35" y="150" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-8</text>
+<rect x="205" y="143" width="635" height="2" fill="#e8eef3"/>
+<rect x="513.428571428572" y="139" width="0.0" height="10" fill="#007769"/>
+<circle cx="513.428571428572" cy="144" r="7" fill="#007769"/>
+<text x="998" y="150" fill="#007769" font-size="19" font-weight="700" text-anchor="end">86.4%</text>
+<text x="35" y="185" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-10</text>
+<rect x="205" y="178" width="635" height="2" fill="#e8eef3"/>
+<rect x="513.428571428572" y="174" width="90.71428571428567" height="10" fill="#007769"/>
+<circle cx="604.1428571428577" cy="179" r="7" fill="#007769"/>
+<text x="998" y="185" fill="#007769" font-size="19" font-weight="700" text-anchor="end">87.4%</text>
+<text x="35" y="220" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-12</text>
+<rect x="205" y="213" width="635" height="2" fill="#e8eef3"/>
+<rect x="513.428571428572" y="209" width="208.64285714285677" height="10" fill="#007769"/>
+<circle cx="722.0714285714288" cy="214" r="7" fill="#007769"/>
+<text x="998" y="220" fill="#007769" font-size="19" font-weight="700" text-anchor="end">88.7%</text>
+<text x="35" y="255" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-16</text>
+<rect x="205" y="248" width="635" height="2" fill="#e8eef3"/>
+<rect x="513.428571428572" y="244" width="145.14285714285654" height="10" fill="#007769"/>
+<circle cx="658.5714285714286" cy="249" r="7" fill="#007769"/>
+<text x="998" y="255" fill="#007769" font-size="19" font-weight="700" text-anchor="end">88.0%</text>
+<text x="35" y="290" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-20</text>
+<rect x="205" y="283" width="635" height="2" fill="#e8eef3"/>
+<rect x="513.428571428572" y="279" width="45.357142857142776" height="10" fill="#007769"/>
+<circle cx="558.7857142857148" cy="284" r="7" fill="#007769"/>
+<text x="998" y="290" fill="#007769" font-size="19" font-weight="700" text-anchor="end">86.9%</text>
+<text x="35" y="325" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-24</text>
+<rect x="205" y="318" width="635" height="2" fill="#e8eef3"/>
+<rect x="277.5714285714283" y="314" width="235.85714285714369" height="10" fill="#ad4029"/>
+<circle cx="277.5714285714283" cy="319" r="7" fill="#ad4029"/>
+<text x="998" y="325" fill="#ad4029" font-size="19" font-weight="700" text-anchor="end">83.8%</text>
+</svg>

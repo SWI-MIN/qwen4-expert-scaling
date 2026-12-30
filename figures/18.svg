@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 277" width="1040" height="277" font-family="Arial, sans-serif"><title>Long inputs dominate response time</title>
+<rect x="0" y="0" width="1040" height="277" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="277" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  18</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Long inputs dominate response time</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">Mean seconds per response (six per cell). Shared scale 0–310 s. 1K = 1,024 input tokens.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<text x="288.66666666666663" y="121" fill="#445e70" font-size="18" font-weight="700" text-anchor="middle">1K</text>
+<text x="574.0" y="121" fill="#445e70" font-size="18" font-weight="700" text-anchor="middle">128K</text>
+<text x="859.3333333333333" y="121" fill="#445e70" font-size="18" font-weight="700" text-anchor="middle">252K</text>
+<text x="34" y="151" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-8</text>
+<rect x="146.0" y="129" width="283.3333333333333" height="31" fill="#ebf1f0"/>
+<text x="288.66666666666663" y="151" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">14.9</text>
+<rect x="431.3333333333333" y="129" width="283.3333333333333" height="31" fill="#8cc0ba"/>
+<text x="574.0" y="151" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">134</text>
+<rect x="716.6666666666666" y="129" width="283.3333333333333" height="31" fill="#1f877b"/>
+<text x="859.3333333333333" y="151" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">271.7</text>
+<text x="34" y="184" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-12</text>
+<rect x="146.0" y="162" width="283.3333333333333" height="31" fill="#f4f5f5"/>
+<text x="288.66666666666663" y="184" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">4</text>
+<rect x="431.3333333333333" y="162" width="283.3333333333333" height="31" fill="#83bbb4"/>
+<text x="574.0" y="184" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">145.8</text>
+<rect x="716.6666666666666" y="162" width="283.3333333333333" height="31" fill="#0d7e70"/>
+<text x="859.3333333333333" y="184" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">294.1</text>
+<text x="34" y="217" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-16</text>
+<rect x="146.0" y="195" width="283.3333333333333" height="31" fill="#f5f6f6"/>
+<text x="288.66666666666663" y="217" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">2.2</text>
+<rect x="431.3333333333333" y="195" width="283.3333333333333" height="31" fill="#7eb9b2"/>
+<text x="574.0" y="217" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">151.3</text>
+<rect x="716.6666666666666" y="195" width="283.3333333333333" height="31" fill="#04796b"/>
+<text x="859.3333333333333" y="217" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">305.2</text>
+<text x="34" y="250" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">D2</text>
+<rect x="146.0" y="228" width="283.3333333333333" height="31" fill="#f4f5f5"/>
+<text x="288.66666666666663" y="250" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">3.7</text>
+<rect x="431.3333333333333" y="228" width="283.3333333333333" height="31" fill="#7eb8b1"/>
+<text x="574.0" y="250" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">152.4</text>
+<rect x="716.6666666666666" y="228" width="283.3333333333333" height="31" fill="#02786a"/>
+<text x="859.3333333333333" y="250" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">306.9</text>
+</svg>

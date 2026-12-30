@@ -1,0 +1,178 @@
+{
+  "he": {
+    "url": "https://huggingface.co/datasets/evalplus/humanevalplus/resolve/d32357cf319e50e9c8d8dab5ea876c72b0fd321b/data/test-00000-of-00001-5973903632b82d40.parquet",
+    "sha": "4436f5c03d77c17e0cbc57543b90665b5c1266f55a43992a5ed7922cd34a7558",
+    "license": "apache-2.0"
+  },
+  "mb": {
+    "url": "https://huggingface.co/datasets/evalplus/mbppplus/resolve/b2d74c91837c3f2a20c1299ae98133cbe7cfa077/data/test-00000-of-00001-d5781c9c51e02795.parquet",
+    "sha": "dc20030b3788fccf617444edcb34138ef13d7e4fafd17bfcb8c1279dbb12399b",
+    "license": "apache-2.0"
+  },
+  "gs": {
+    "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/main/test-00000-of-00001.parquet",
+    "sha": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+    "license": [
+      "mit"
+    ]
+  },
+  "bf": {
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_simple.json",
+    "sha": "fbc37b2ad252bf9af985582e0e07b456173fe627d957491472ea9cef5fb83158",
+    "license": "apache-2.0"
+  },
+  "ans": {
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_simple.json",
+    "sha": "2911a2bc00df82c4f999ffa64fedb0164cb88e96212ffa5972087eb91fd496ee",
+    "license": "apache-2.0"
+  },
+  "live": {
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/BFCL_v3_live_simple.json",
+    "sha": "b398743e6c0dfd2a87cee97a3bc1b9b90b81edc228c3153a820a93b51186fc00",
+    "license": "apache-2.0"
+  },
+  "liveans": {
+    "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/61fc0608cfd831fcfbbaa676ebdfef0ed963eeda/possible_answer/BFCL_v3_live_simple.json",
+    "sha": "4a1988780cdd8a723967587614cb84a9f53aa5d6fd37f83c78a0dd7acc2f3d15",
+    "license": "apache-2.0"
+  },
+  "pro": {
+    "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro/resolve/b189ec765aa7ed75c8acfea42df31fdae71f97be/data/test-00000-of-00001.parquet",
+    "sha": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+    "license": "mit"
+  },
+  "junior_chinese_exam": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/junior_chinese_exam_test.csv",
+    "sha": "63d159d40b1218993fcebda9b531f38c55a6be863464ac1e65f7366ff67fb6c4",
+    "license": "mit"
+  },
+  "tve_chinese_language": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/tve_chinese_language_test.csv",
+    "sha": "7e198618496438c2c610103427b070daeca5ec9b744c8db6ec7e2a23f8c9b606",
+    "license": "mit"
+  },
+  "chinese_language_and_literature": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/chinese_language_and_literature_test.csv",
+    "sha": "e794d1997cfb9d0735031a1146d68f4e6970b5c7b9f5c8dd18e8f54c9d4984f4",
+    "license": "mit"
+  },
+  "geography_of_taiwan": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/geography_of_taiwan_test.csv",
+    "sha": "95c72cb8c78ab7e0542d432908eb1fdd3142d7852f3283e9846e460f505e146f",
+    "license": "mit"
+  },
+  "junior_social_studies": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/junior_social_studies_test.csv",
+    "sha": "9fe66398918a33ba0ec02021d2fdb175156591c543623628901f9ea423a91543",
+    "license": "mit"
+  },
+  "ttqav2": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/ttqav2_test.csv",
+    "sha": "e69b4d0640da3ec58682d30773ba5d42cec32b32622a318ab51c9c43724b6dcf",
+    "license": "mit"
+  },
+  "jce_humanities": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/jce_humanities_test.csv",
+    "sha": "176b903ccdae1eccaba5c2defcd31f62eb8fdbd770aa59bc1ed33b5a3dffe13a",
+    "license": "mit"
+  },
+  "official_document_management": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/official_document_management_test.csv",
+    "sha": "8944c4f1c264deffa718c9fb77ddae235b11d85d80e52aec7104dd007d7cde93",
+    "license": "mit"
+  },
+  "education": {
+    "url": "https://huggingface.co/datasets/ikala/tmmluplus/resolve/639a64db464b4661feb91817b9edfe43932bdf18/data/education_test.csv",
+    "sha": "99597f8e5c55b63aa552ab3088c91b57352c2830723fcd1abb1ef878acb8d4c6",
+    "license": "mit"
+  },
+  "logical_deduction": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/logical_deduction/validation-00000-of-00001.parquet",
+    "sha": "9ff566fbf1a71390471a59c147741dcc68e81d0ce77b6904a6a3043548c34fc1",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "tracking_shuffled_objects": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/tracking_shuffled_objects/validation-00000-of-00001.parquet",
+    "sha": "89c0957d6cc1d2a2c0b2389db9cdb8d3e51dbd887a6939cd2c76e1c1fd47194a",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "formal_fallacies_syllogisms_negation": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/formal_fallacies_syllogisms_negation/validation-00000-of-00001.parquet",
+    "sha": "b20e00ff74f51c11ba1c7dca927d278570ef3f16f431a534af1fea8865110b53",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "temporal_sequences": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/temporal_sequences/validation-00000-of-00001.parquet",
+    "sha": "c10856118c4da56c4b512e0fa78012c25297394279d36415a0580cf5f346c9b2",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "reasoning_about_colored_objects": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/reasoning_about_colored_objects/validation-00000-of-00001.parquet",
+    "sha": "de4b953cbfe29c4eb7ee52f2bdc02dca93d6231e7e302927aa0ccf7a7f2de724",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "navigate": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/navigate/validation-00000-of-00001.parquet",
+    "sha": "1367a208cf522a7fa3624ed757c92fbda53dd5b67d600da31086c114e323af11",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "date_understanding": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/date_understanding/validation-00000-of-00001.parquet",
+    "sha": "060cb4cb1cb78713b85413d6b8d092638e1e2b04684e8ba9287b626b650f4a17",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "object_counting": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/object_counting/validation-00000-of-00001.parquet",
+    "sha": "1dd3513d8c47b34b1f6708297d7af930e87898836d5aba83b9cfb935ef6c62e5",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "auto_debugging": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/auto_debugging/validation-00000-of-00001.parquet",
+    "sha": "d6f9edddd11dbd1f3d8c557df462d61504a5797053d1549945e47843c0b64175",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "code_line_description": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/code_line_description/validation-00000-of-00001.parquet",
+    "sha": "939d7439c8f23e124a03cb08a897b6e9e248fc56897461b86b51e5ec65ab70c8",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "logic_grid_puzzle": {
+    "url": "https://huggingface.co/datasets/tasksource/bigbench/resolve/b8ee34693560a13a9feac6aa5540449e18b7eddb/logic_grid_puzzle/validation-00000-of-00001.parquet",
+    "sha": "4bfa475b801484cd0ae9b450c97c30c8bd11743e60f7c4741dafe244fc14847d",
+    "license": [
+      "apache-2.0"
+    ]
+  },
+  "all": {
+    "url": "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/all/test-00000-of-00001.parquet",
+    "sha": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+    "license": [
+      "mit"
+    ]
+  },
+  "ifdata": {
+    "url": "https://huggingface.co/datasets/google/IFEval/resolve/966cd89545d6b6acfd7638bc708b98261ca58e84/ifeval_input_data.jsonl",
+    "sha": "6a85310ca8ce15eff755aa08a3a4ff931c7e273e7515ebb3c492ea85fd8288f2",
+    "license": "apache-2.0"
+  }
+}

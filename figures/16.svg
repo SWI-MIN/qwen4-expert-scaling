@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 343" width="1040" height="343" font-family="Arial, sans-serif"><title>Main and held-out accuracy</title>
+<rect x="0" y="0" width="1040" height="343" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="343" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  16</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Main and held-out accuracy</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">Different item sets. Natural high only. Each column shows accuracy (%).</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<text x="360.0" y="121" fill="#445e70" font-size="18" font-weight="700" text-anchor="middle">Main (1,000)</text>
+<text x="788.0" y="121" fill="#445e70" font-size="18" font-weight="700" text-anchor="middle">Held out (200)</text>
+<text x="34" y="151" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-8</text>
+<rect x="146.0" y="129" width="426.0" height="31" fill="#4b9e94"/>
+<text x="360.0" y="151" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">86.4</text>
+<rect x="574.0" y="129" width="426.0" height="31" fill="#42998f"/>
+<text x="788.0" y="151" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">88</text>
+<text x="34" y="184" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-12</text>
+<rect x="146.0" y="162" width="426.0" height="31" fill="#3e978d"/>
+<text x="360.0" y="184" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">88.7</text>
+<rect x="574.0" y="162" width="426.0" height="31" fill="#349287"/>
+<text x="788.0" y="184" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">90.5</text>
+<text x="34" y="217" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">Top-16</text>
+<rect x="146.0" y="195" width="426.0" height="31" fill="#42998f"/>
+<text x="360.0" y="217" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">88</text>
+<rect x="574.0" y="195" width="426.0" height="31" fill="#379389"/>
+<text x="788.0" y="217" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">90</text>
+<text x="34" y="250" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">D2</text>
+<rect x="146.0" y="228" width="426.0" height="31" fill="#42998f"/>
+<text x="360.0" y="250" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">87.9</text>
+<rect x="574.0" y="228" width="426.0" height="31" fill="#58a59b"/>
+<text x="788.0" y="250" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">84</text>
+<text x="34" y="283" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">D3</text>
+<rect x="146.0" y="261" width="426.0" height="31" fill="#40988e"/>
+<text x="360.0" y="283" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">88.4</text>
+<rect x="574.0" y="261" width="426.0" height="31" fill="#42998f"/>
+<text x="788.0" y="283" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">88</text>
+<text x="34" y="316" fill="#142f46" font-size="18" font-weight="700" text-anchor="start">D7</text>
+<rect x="146.0" y="294" width="426.0" height="31" fill="#3d978c"/>
+<text x="360.0" y="316" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">88.9</text>
+<rect x="574.0" y="294" width="426.0" height="31" fill="#2f8f84"/>
+<text x="788.0" y="316" fill="#000000" font-size="18" font-weight="600" text-anchor="middle">91.5</text>
+</svg>

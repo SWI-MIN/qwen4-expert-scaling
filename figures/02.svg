@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 231" width="1040" height="231" font-family="Arial, sans-serif"><title>Two decisions that affect different costs</title>
+<rect x="0" y="0" width="1040" height="231" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="231" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  02</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Two decisions that affect different costs</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">The GPU cache is common to both policies. K controls the routed mixture.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<rect x="34" y="112" width="225" height="96" fill="#e8eef3"/>
+<text x="46" y="149" fill="#142f46" font-size="22" font-weight="700" text-anchor="start">Fixed K</text>
+<text x="46" y="184" fill="#445e70" font-size="18" font-weight="500" text-anchor="start">Same K per token</text>
+<rect x="282" y="112" width="225" height="96" fill="#e8eef3"/>
+<text x="294" y="149" fill="#142f46" font-size="22" font-weight="700" text-anchor="start">Dynamic K</text>
+<text x="294" y="184" fill="#445e70" font-size="18" font-weight="500" text-anchor="start">8 to 16 per token</text>
+<rect x="530" y="112" width="225" height="96" fill="#e8eef3"/>
+<text x="542" y="149" fill="#142f46" font-size="22" font-weight="700" text-anchor="start">Weight cache</text>
+<text x="542" y="184" fill="#445e70" font-size="18" font-weight="500" text-anchor="start">5,632 MiB on GPU</text>
+<rect x="778" y="112" width="225" height="96" fill="#d7f1ea"/>
+<text x="790" y="149" fill="#142f46" font-size="22" font-weight="700" text-anchor="start">Execution</text>
+<text x="790" y="184" fill="#445e70" font-size="18" font-weight="500" text-anchor="start">Prefill vs decode</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 352" width="1040" height="352" font-family="Arial, sans-serif"><title>Reduction in total response time</title>
+<rect x="0" y="0" width="1040" height="352" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="352" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  15</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Reduction in total response time</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">8,192 budget vs natural high on the same 180 items per configuration. Historical cases excluded.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<text x="205.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">0</text>
+<text x="840.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">65</text>
+<text x="35" y="150" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-8</text>
+<rect x="205" y="143" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="139" width="221.80972798447397" height="10" fill="#007769"/>
+<circle cx="426.80972798447397" cy="144" r="7" fill="#007769"/>
+<text x="998" y="150" fill="#007769" font-size="19" font-weight="700" text-anchor="end">22.7%</text>
+<text x="35" y="185" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-12</text>
+<rect x="205" y="178" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="174" width="250.29608902699692" height="10" fill="#007769"/>
+<circle cx="455.2960890269969" cy="179" r="7" fill="#007769"/>
+<text x="998" y="185" fill="#007769" font-size="19" font-weight="700" text-anchor="end">25.6%</text>
+<text x="35" y="220" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-16</text>
+<rect x="205" y="213" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="209" width="258.73209302985515" height="10" fill="#007769"/>
+<circle cx="463.73209302985515" cy="214" r="7" fill="#007769"/>
+<text x="998" y="220" fill="#007769" font-size="19" font-weight="700" text-anchor="end">26.5%</text>
+<text x="35" y="255" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">D2</text>
+<rect x="205" y="248" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="244" width="422.5703069942613" height="10" fill="#007769"/>
+<circle cx="627.5703069942613" cy="249" r="7" fill="#007769"/>
+<text x="998" y="255" fill="#007769" font-size="19" font-weight="700" text-anchor="end">43.3%</text>
+<text x="35" y="290" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">D3</text>
+<rect x="205" y="283" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="279" width="419.2397043425178" height="10" fill="#007769"/>
+<circle cx="624.2397043425178" cy="284" r="7" fill="#007769"/>
+<text x="998" y="290" fill="#007769" font-size="19" font-weight="700" text-anchor="end">42.9%</text>
+<text x="35" y="325" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">D7</text>
+<rect x="205" y="318" width="635" height="2" fill="#e8eef3"/>
+<rect x="205.0" y="314" width="562.609356031051" height="10" fill="#007769"/>
+<circle cx="767.609356031051" cy="319" r="7" fill="#007769"/>
+<text x="998" y="325" fill="#007769" font-size="19" font-weight="700" text-anchor="end">57.6%</text>
+</svg>

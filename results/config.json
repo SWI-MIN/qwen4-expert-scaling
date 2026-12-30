@@ -1,0 +1,40 @@
+{
+  "cfg": [
+    "K08",
+    "K10",
+    "K10A",
+    "K12",
+    "K12A",
+    "K16",
+    "K16A",
+    "K20",
+    "K20A",
+    "K24",
+    "K24A"
+  ],
+  "settings": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "repeat_penalty": 1.0,
+    "cache_prompt": false,
+    "n_predict": -1,
+    "stream": true,
+    "return_tokens": true
+  },
+  "ctx": 262144,
+  "slots": 1,
+  "KV": "q8_0",
+  "batch": 512,
+  "ubatch": 256,
+  "threads": 8,
+  "cache": 5632,
+  "share": 0,
+  "reasoning": "high",
+  "max_turns": 6,
+  "timeout": 3600,
+  "alpha": "suffix A = S(8), otherwise S(K)",
+  "shift": false
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 352" width="1040" height="352" font-family="Arial, sans-serif"><title>Change in correct answers</title>
+<rect x="0" y="0" width="1040" height="352" fill="#ffffff"/>
+<rect x="0" y="0" width="7" height="352" fill="#007769"/>
+<text x="34" y="39" fill="#007769" font-size="18" font-weight="700" text-anchor="start">FIG  14</text>
+<text x="141" y="40" fill="#142f46" font-size="28" font-weight="700" text-anchor="start">Change in correct answers</text>
+<text x="34" y="75" fill="#445e70" font-size="19" font-weight="500" text-anchor="start">8,192 budget vs natural high on the same 180 items per configuration. Historical cases excluded.</text>
+<rect x="34" y="91" width="970" height="2" fill="#e8eef3"/>
+<text x="205.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">-2</text>
+<text x="522.5" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">0</text>
+<text x="840.0" y="119" fill="#445e70" font-size="17" font-weight="500" text-anchor="middle">2</text>
+<text x="35" y="150" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-8</text>
+<rect x="205" y="143" width="635" height="2" fill="#e8eef3"/>
+<rect x="522.5" y="139" width="158.75" height="10" fill="#007769"/>
+<circle cx="681.25" cy="144" r="7" fill="#007769"/>
+<text x="998" y="150" fill="#007769" font-size="19" font-weight="700" text-anchor="end">+1</text>
+<text x="35" y="185" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-12</text>
+<rect x="205" y="178" width="635" height="2" fill="#e8eef3"/>
+<rect x="363.75" y="174" width="158.75" height="10" fill="#ad4029"/>
+<circle cx="363.75" cy="179" r="7" fill="#ad4029"/>
+<text x="998" y="185" fill="#ad4029" font-size="19" font-weight="700" text-anchor="end">-1</text>
+<text x="35" y="220" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">Top-16</text>
+<rect x="205" y="213" width="635" height="2" fill="#e8eef3"/>
+<rect x="522.5" y="209" width="158.75" height="10" fill="#007769"/>
+<circle cx="681.25" cy="214" r="7" fill="#007769"/>
+<text x="998" y="220" fill="#007769" font-size="19" font-weight="700" text-anchor="end">+1</text>
+<text x="35" y="255" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">D2</text>
+<rect x="205" y="248" width="635" height="2" fill="#e8eef3"/>
+<rect x="522.5" y="244" width="158.75" height="10" fill="#007769"/>
+<circle cx="681.25" cy="249" r="7" fill="#007769"/>
+<text x="998" y="255" fill="#007769" font-size="19" font-weight="700" text-anchor="end">+1</text>
+<text x="35" y="290" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">D3</text>
+<rect x="205" y="283" width="635" height="2" fill="#e8eef3"/>
+<rect x="522.5" y="279" width="0.0" height="10" fill="#007769"/>
+<circle cx="522.5" cy="284" r="7" fill="#007769"/>
+<text x="998" y="290" fill="#007769" font-size="19" font-weight="700" text-anchor="end">+0</text>
+<text x="35" y="325" fill="#142f46" font-size="19" font-weight="700" text-anchor="start">D7</text>
+<rect x="205" y="318" width="635" height="2" fill="#e8eef3"/>
+<rect x="522.5" y="314" width="158.75" height="10" fill="#007769"/>
+<circle cx="681.25" cy="319" r="7" fill="#007769"/>
+<text x="998" y="325" fill="#007769" font-size="19" font-weight="700" text-anchor="end">+1</text>
+</svg>
