@@ -22,3 +22,11 @@ The first command checks release integrity. The next two overwrite the five deri
 - **sources.csv** counts items once in each of main, think and sealed using natural stock. he/mb = EvalPlus, gs = GSM8K, all/pro = MMLU variants, bf/live = offline BFCL-derived subsets, tw = TMMLU+, local = generated or transformed tasks. See **sources.json** for origin metadata, **timing.json** for aggregate background flags and the [methods](../methodology/README.md) for remaining files.
 
 The [paper](../paper/paper.md) distinguishes confirmatory from exploratory comparisons. The [replay kit](../replay/README.md) reconstructs tasks for fresh inference. Original responses, reasoning and private logs remain unavailable.
+
+## v1.2 closed-book supplement
+
+From the root run `python3 -B reproduction/closed_book.py` with the standard library. It recomputes four-way counts and paired changes from the [1,200 binary grade rows](../results/closed_book.csv), joins six Qwen4 profiles from the original trial table by item and checks the [eight-way miss audit](../results/common_misses.csv). Item, split, domain and level retain their original meanings. One denotes correct and zero denotes no credit.
+
+In the audit, finding codes are key (answer or option conflict), test (test conflict), contract (incomplete prose specification), mixed (specification and model errors) and open (unresolved). strict_fails counts submissions receiving zero. non_single_letter counts choice responses outside the required format. reference_pass records whether the reference passed. test_count counts suite cases. shared_failed_tests counts cases failed by all eight submissions. submissions_passing_examples counts programs passing all three displayed examples. Blanks are inapplicable. See the [source manifest](../results/sources.json).
+
+The hosted models contributed 1,200 first submissions each, separate from the original Qwen4 records. We used three concurrent slots with temporary conversations in Codex CLI 0.180.0-alpha.5.1. After an interruption we retained 1,773 completed responses and reissued only three in-flight tasks. Hosted seeds were not matched to Qwen. This script makes no service calls and cannot regrade private answers.

@@ -1,3 +1,9 @@
+# v1.2 · 2026-12-30
+
+The bilingual report adds four pages comparing LUNA, ASTRA, Top-8 and Top-12 and auditing 27 shared misses. The [new grades](results/closed_book.csv) and [audit summary](results/common_misses.csv) are separate from the original 30,444 observations. Original grades remain unchanged. [Offline verification](reproduction/closed_book.py) requires only Python.
+
+中英文報告新增四頁，對照 LUNA、ASTRA、Top-8 與 Top-12，並稽核 27 道八組共同失分題。新增逐題成績與稽核摘要單獨存放，原有 30,444 筆觀察及評分不變。可使用 Python 離線重算。
+
 # v1.1 · 2026-12-30
 
 [Replay kit](replay/README.md) adds D1–D8, the fixed and dynamic graph patches, the intervention sampler patch, task reconstruction and a portable evaluation harness. [MIT-NC](LICENSE-CODE.md) covers original software. The v1.0 papers and data are unchanged. Their descriptions of release contents refer to v1.0. Reconstructed tasks and seeds are now linkable to trial IDs. Original model output remains private.

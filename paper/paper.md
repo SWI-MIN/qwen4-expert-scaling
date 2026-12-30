@@ -2,7 +2,7 @@
 
 **Accuracy, Reasoning Efficiency, and Long-Tail Failure Analysis**
 
-SWI-MIN　·　Technical report　·　30 December 2026　·　v1.0
+SWI-MIN　·　Technical report　·　30 December 2026　·　v1.2
 
 ## Abstract
 
@@ -15,6 +15,8 @@ Stock Top-8 solved 864 of 1,000 main items. Fixed Top-12 solved 23 more. Total r
 ![Accuracy and cost on the main set. Top-12+A, Top-10, Top-12 and D7 form the empirical frontier among complete profiles.](../figures/11.svg)
 
 *Fig. 11 · Accuracy and cost on the main set. Top-12+A, Top-10, Top-12 and D7 form the empirical frontier among complete profiles.*
+
+**New in this edition**　The supplement compares LUNA, ASTRA, Top-8 and Top-12 and examines 27 shared misses.
 
 **Keywords**　mixture of experts, inference-time compute, adaptive routing, long tails, paired evaluation
 
@@ -438,7 +440,7 @@ Profiles overlapping background compilation are shown including retests. Only ag
 
 ### Reproduction scope
 
-The [reanalysis guide](../reproduction/README.md) covers anonymous response metrics, three matrix types, routing histograms and analysis code. These allow recomputation of major comparisons. Original questions, reasoning traces, verbatim answers and the research engine are excluded. Exact replay and independent regrading are unavailable. Deduplication cannot rule out semantic overlap or training contamination. One model, quantization and machine cannot represent the Qwen family.
+The [reanalysis guide](../reproduction/README.md) covers numerical checks. The [replay kit](../replay/README.md) reconstructs tasks and the Qwen schedule and includes engine patches. Private reasoning and answers remain unavailable for independent regrading. Semantic overlap and training contamination remain possible. One quantized model and host cannot represent the Qwen family.
 
 ### Conclusion
 
@@ -465,6 +467,135 @@ For each response take the first and last 8,192 Unicode code points. Slide a 64-
 Higher K might introduce unusual expert combinations for certain prefixes or amplify an upstream signal, favoring repetition over ending reasoning. We lack token-level expert IDs for these cases.
 
 A future study could replay a fixed prefix before looping, track expert identities, weighted outputs and stop probabilities by layer, then replace suspect experts at constant K. Controls matched on routing weight and upstream interventions before and after loop onset, with checks on ordinary items, could separate triggers, sustaining effects and correlates. We have not run these experiments.
+---
+
+## Supplement A · Four profiles on the same questions
+
+**ASTRA solved 956 main items. Top-12 solved 23 more than stock, 34 more than LUNA and 69 fewer than ASTRA.** Excluding simulated tool tasks left the ordering unchanged.
+
+| Set | Items | LUNA | ASTRA | Top-8 stock | Top-12 |
+|---|---:|---:|---:|---:|---:|
+| Main | 1,000 | 85.3% | 95.6% | 86.4% | 88.7% |
+| Main excluding C9 | 900 | 85.8% | 95.4% | 86.4% | 88.0% |
+| Original holdout | 200 | 86.0% | 96.5% | 88.0% | 90.5% |
+| Holdout excluding C9 | 180 | 87.2% | 97.2% | 87.8% | 90.0% |
+
+*Table A1 · Accuracy. In column order the main counts were 853, 956, 864 and 887. The original holdout counts were 172, 193, 176 and 181. We report these sets separately. The holdout had already been opened, so it cannot serve as a new blind test.*
+
+### Comparison design
+
+We added this descriptive comparison after the main study. LUNA and ASTRA used Codex model IDs `gpt-6-luna` and `gpt-6.3-astra`, both at high effort. We reused the first natural high responses from fixed Top-8 and Top-12 on Qwen4, both without Alpha. We matched task text, difficulty mix and grading rules. We compare accuracy only.
+
+Each new model received a separate temporary conversation per item, with at most three conversations running concurrently. We prohibited searches, code execution and external tools during answering. C9 used simulated text replies from the original protocol. Code ran in network-disabled containers only after submission. An interruption required reissuing three unfinished tasks. We retained one completed answer per task without selecting by score. The event log for 2,400 submissions and 2,730 turns showed no tool calls. All grades matched on recheck, including 376 code submissions.
+
+System instructions, sampling, reasoning resources and context handling could differ. The task reconstruction method was public. Prior exposure cannot be ruled out. These results do not establish performance for other releases, hardware speed or effects of retrieval.
+
+### Paired results
+
+On the main set, Top-8 solved 77 items that LUNA missed and missed 66 that LUNA solved. The corresponding counts for Top-12 versus LUNA were 92 and 58. For ASTRA versus Top-12 they were 74 and 5. Similar scores can conceal different failure patterns.
+
+| Main tier | Items | LUNA | ASTRA | Top-8 | Top-12 |
+|---|---:|---:|---:|---:|---:|
+| L0 | 400 | 359 | 384 | 363 | 365 |
+| L1 | 300 | 253 | 288 | 252 | 263 |
+| L2 | 200 | 161 | 188 | 166 | 175 |
+| L3 | 100 | 80 | 96 | 83 | 84 |
+
+*Table A2 · Correct counts by original difficulty tier.*
+
+[Four-way grades](../results/closed_book.csv) · [Offline checks](../reproduction/closed_book.py) · [Audit data](../results/common_misses.csv)
+
+---
+
+## Supplement B · Where did four extra experts help?
+
+| Main domain | LUNA | ASTRA | Top-8 | Top-12 | Gains | Losses |
+|---|---:|---:|---:|---:|---:|---:|
+| C1 Code generation | 82 | 87 | 82 | 82 | 4 | 4 |
+| C2 Code comprehension and repair | 76 | 95 | 78 | 85 | 11 | 4 |
+| C3 Mathematics | 89 | 96 | 86 | 93 | 7 | 0 |
+| C4 Logic | 93 | 99 | 96 | 96 | 2 | 2 |
+| C5 Science | 87 | 94 | 84 | 87 | 6 | 3 |
+| C6 General knowledge | 87 | 91 | 84 | 78 | 3 | 9 |
+| C7 Traditional Chinese | 89 | 97 | 91 | 90 | 1 | 2 |
+| C8 Instruction following | 82 | 100 | 79 | 83 | 10 | 6 |
+| C9 Simulated tools and agents | 81 | 97 | 86 | 95 | 9 | 0 |
+| C10 Data and long text | 87 | 100 | 98 | 98 | 1 | 1 |
+| Total | 853 | 956 | 864 | 887 | 54 | 31 |
+
+*Table B1 · Correct out of 100 per domain. Gains count items Top-12 solved and Top-8 missed. Losses count the reverse. C10 excludes the long-input stress tests in §9.*
+
+### Could retrieval recover the knowledge losses?
+
+Moving from Top-8 to Top-12 improved five domains, tied three and lowered two. Simulated tools gained nine solves, and code comprehension and mathematics each gained seven. General knowledge lost six and Traditional Chinese lost one. **The nine knowledge items that flipped from correct to wrong are a useful starting point for a retrieval study.** Missing verifiable facts might be supplied externally. Reading the evidence and following instructions would still be necessary.
+
+General knowledge moved the other way on the original holdout, from 15/20 to 18/20. Both profiles scored 18/20 in Traditional Chinese. Each domain had only 20 items. Neither a general decline in knowledge nor recovery through retrieval has been established.
+
+### Why feature Top-12?
+
+Fixed K makes the change from stock easy to interpret. D7 solved two more items than Top-12 on each set. Retests give no clear indication of lower consistency for D7. With two additional seeds on each of 100 items, D7 and Top-12 both flipped correctness 24 times in 200 comparisons with the first response, affecting 16 and 18 items respectively. Stock flipped 21 times on 13 items. These counts describe grade flips only and cannot establish equal stability.
+
+---
+
+## Supplement C · Auditing 27 shared misses
+
+Six Qwen4 profiles (Top-8, Top-12, Top-16, D2, D3, D7) and the two hosted models **all scored zero on 27 of the 1,000 main items**. The four headline profiles alone shared 33 misses. We audited the eight-way intersection only. The six additional main items and five shared holdout misses were outside this audit.
+
+We reviewed one exact-answer item, 13 multiple-choice items and 13 coding items. We traced the frozen sources, option order, keys or test code and reproduced all 216 original grades. We found no local key remapping or scoring implementation error in this sample. IDs below refer to the public item column. Agreement among models cannot establish a correct answer.
+
+### Four contradictions checkable from the task
+
+| ID | Finding |
+|---|---|
+| 173 | The loop condition never changes. All eight identified nontermination. The key expects 6. |
+| 318 | Negative 25 minus negative 11 is −14. All eight chose −14. The key gives +14. |
+| 1063 | Rising from R to 2R gives v² = GM/R. The task asks for speed but the key gives speed squared. |
+| 1300 | With up/down odds of 1/3, the chance of ever reaching +5 is (1/3)⁵, about 0.00412. No option fits. |
+
+### Ten choices left unresolved
+
+| ID | Reason for withholding judgment |
+|---|---|
+| 31 | The permafrost clue raises a question about the keyed biome classification. |
+| 53 | The historical period, concepts of heredity and terminology need disambiguation. |
+| 68 | The question leaves room for disagreement about pooling views across theorists. |
+| 221 | The same firms can operate across both national borders and media categories. |
+| 229 | The anchor for “later” is unclear. From the stated present we get Dec 31. The key gives Dec 30, the starting date. |
+| 317 | The comparison of particle penetration lacks medium and energy conditions. |
+| 967 | Several inferences fit the passage. The most direct one is debatable. |
+| 1193 | The age calculation depends on decay constants, branching and approximations. |
+| 1388 | Substitution of about 0.31 gives roughly 74 days, between 72 and 76. Rounding is unspecified. |
+| 1392 | Attributing the argument to its author requires checking the original passage. |
+
+---
+
+## Supplement D · Why did the programs fail?
+
+All 13 MBPP+ reference implementations passed their respective suites. All 104 model submissions failed the full suites, although **102 passed all three displayed examples**. We also ran individual cases in isolation from the host to identify failures shared by all eight submissions. Passing the examples alone cannot establish correctness.
+
+| ID | Shared / total | Test behavior or conflict |
+|---|---:|---|
+| 314 | 9/112 | The prompt asks to remove all whitespace. Tests retain tabs and newlines. |
+| 1197 | 2/111 | Flipping only interior bits should leave integer 1 intact. The test expects 3. |
+| 92 | 58/113 | Runs of capitals are split using nonoverlapping pairs. |
+| 268 | 100/115 | Malformed or concatenated dates require partial rewriting. |
+| 930 | 20/106 | A suffix pattern matches inside words. The repair stub hints at this behavior. |
+| 931 | 90/110 | Two capital-P words must occur in one string. No match requires a specific null result. |
+| 1048 | 100/113 | Empty segments from repeated underscores must retain underscores. |
+| 1119 | 8/107 | Only integers count, even when a smaller floating-point value exists. |
+| 1147 | 8/121 | Unmatched parentheses must be tolerated. |
+| 1228 | 1/114 | A zero denominator requires positive infinity. |
+| 1306 | 4/113 | Noncontiguous ordered subsequences count as matches. |
+| 1313 | 13/108 | Noninteger factorial inputs are scored by the reference implementation’s branches. |
+| 1364 | 58/103 | Negative indices require a fixed value. Top-12 and D2 also use an incorrect recurrence and fail all three displayed examples. |
+
+*Table D1 · The first two cases show conflicts, the next ten rely on rules incompletely stated in prose, and the last combines a specification gap and model errors. Numerators count tests failed by all eight, including exceptions. Item 1197 also includes a Boolean edge case.*
+
+### Does this change the comparison?
+
+Separately, 16 of 104 multiple-choice responses across four items violated the single-letter rule, four on item 1300. Format errors can coexist with task defects. The evidence supports neither treating every shared miss as a capability failure nor granting blanket credit.
+
+We retain the original scores. As a sensitivity check only, omitting items 173, 318, 1063, 1300, 314 and 1197 leaves 994 items. Accuracy becomes **85.81%, 96.18%, 86.92% and 89.24%** for LUNA, ASTRA, Top-8 and Top-12. Removing shared zeros necessarily preserves correct counts and paired gains and losses. This outcome-selected audit cannot estimate the error rate of the full benchmark.
 
 [References](references.bib) · [Limitations](../limitations.md) · [All matrices](../results/matrices/) · [Home](../README.md)
 

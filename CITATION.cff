@@ -4,7 +4,7 @@ type: dataset
 authors:
   - name: "SWI-MIN"
 title: "Inference-Time Expert Scaling in Qwen4-35B-A3B: Accuracy, Reasoning Efficiency, and Long-Tail Failure Analysis"
-version: "1.0"
+version: "1.2"
 date-released: 2026-12-30
 url: "https://github.com/SWI-MIN/qwen4-expert-scaling"
 preferred-citation:

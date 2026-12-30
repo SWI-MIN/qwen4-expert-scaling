@@ -21,11 +21,26 @@ We tested 11 fixed settings and eight per-token policies using one 256K slot. Th
 
 Gray gives baseline accuracy (%). Colors and signed values show changes in percentage points across eight selected profiles. Columns group code understanding, logic, instructions, tools, then generation, math, Traditional Chinese, documents, then science and knowledge. [All 19 profiles](figures/09.svg) · [Pairwise gains and losses](results/matrices/tables-23/5.2.csv)
 
+## Closed-book supplement · Four-way accuracy
+
+On the same 1,000 tasks, Top-12 solved 34 more than LUNA and 69 fewer than ASTRA. Relative to Top-8, it lost six net solves in general knowledge and one in Traditional Chinese. General knowledge gained three on the original holdout. Retrieval was not tested.
+
+| Set | Items | LUNA | ASTRA | Top-8 stock | Top-12 |
+|---|---:|---:|---:|---:|---:|
+| Main | 1,000 | 85.3% | 95.6% | 86.4% | 88.7% |
+| Main excluding C9 | 900 | 85.8% | 95.4% | 86.4% | 88.0% |
+| Original holdout | 200 | 86.0% | 96.5% | 88.0% | 90.5% |
+| Holdout excluding C9 | 180 | 87.2% | 97.2% | 87.8% | 90.0% |
+
+C9 used simulated text replies. No external tools assisted answering. Each hosted model used one fresh conversation per item at high effort. System prompts, sampling and reasoning resources may differ. The original holdout had been opened. Six of 27 misses shared by eight profiles showed a verifiable key, option or test conflict. Grades are unchanged.
+
+[Supplements A–D](paper/paper.md) · [PDF pp. 22–25](paper/paper.pdf#page=22) · [Item grades](results/closed_book.csv) · [27-item audit](results/common_misses.csv)
+
 ## Three findings worth checking
 
 - Alpha lowered accuracy in all five same-K pairs here. Top-16+A withdrew after basic checks, so only 400 items are comparable for that pair.
 - An 8,192-token reasoning budget saved 40.9% of response time in a 180-item set across six profiles. Four items accounted for 95.2% of the net saving. On six deliberately difficult historical cases, solves fell from 24 to 16 out of 36.
-- All 48 long-input responses at 128K and 252K passed, on only six shared task families. The paper ends with a hypothesis about repetition in context failures at higher K.
+- All 48 long-input responses at 128K and 252K passed, on only six shared task families. Section 11 presents a hypothesis about repetition in context failures at higher K.
 
 **Keywords**　Qwen4-35B-A3B · Mixture of Experts (MoE) · inference-time expert scaling · fixed and dynamic Top-K routing · Token Alpha · reasoning budget · overthinking · long-context inference
 

@@ -22,3 +22,11 @@ python3 -B reproduction/verify.py
 - **sources.csv** 以自然原版在 main、think、sealed 各計一次。he/mb 為 EvalPlus，gs 為 GSM8K，all/pro 為 MMLU 系列，bf/live 為離線 BFCL 衍生題，tw 為 TMMLU+，local 為生成或加工題。**sources.json** 記錄題源，**timing.json** 為背景標記彙總，其餘見[方法](../methodology/README.zh-TW.md)。
 
 [論文](../paper/paper.zh-TW.md)區分驗證與探索。[重現套件](../replay/README.zh-TW.md)可重建題目及重跑推論。原始作答、思考和私人紀錄不公開。
+
+## v1.2 閉卷補測
+
+在根目錄執行 `python3 -B reproduction/closed_book.py`。只用 Python 標準庫。程式從 [1,200 題二元成績](../results/closed_book.csv)重算四組正確題數與配對得失，依 item 對照原始逐題表六組 Qwen4 成績，並查核[八組共同失分題](../results/common_misses.csv)。item 是原公開逐題表的題號，split、domain、level 沿用定義，1 表答對，0 表未得分。
+
+稽核表 finding 欄中 key 表答案或選項衝突，test 表測例衝突，contract 表文字規格未完整說明，mixed 表規格與模型問題並存，open 表未定。strict_fails 計原規則零分份數。non_single_letter 計選擇題非單字母作答。reference_pass 表參考解通過，test_count 為測例數，shared_failed_tests 為八份程式皆失敗的測例數，submissions_passing_examples 計通過三個明示範例的份數。空欄不適用。第三方來源見[題源清單](../results/sources.json)。
+
+兩個服務模型各 1,200 份首答，與原 Qwen4 記錄分開。使用 Codex CLI 0.180.0-alpha.5.1 的臨時對話。三路並行，先前 1,773 份交卷在中斷後保留，僅三份在途工作重新發送。服務端未鎖定與 Qwen 相同的種子。此工具不會向服務發送請求，也不能從公開數值重新評定私有原答。
