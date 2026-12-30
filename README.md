@@ -27,6 +27,10 @@ Gray gives baseline accuracy (%). Colors and signed values show changes in perce
 - An 8,192-token reasoning budget saved 40.9% of response time in a 180-item set across six profiles. Four items accounted for 95.2% of the net saving. On six deliberately difficult historical cases, solves fell from 24 to 16 out of 36.
 - All 48 long-input responses at 128K and 252K passed, on only six shared task families. The paper ends with a hypothesis about repetition in context failures at higher K.
 
+**Keywords**　Qwen4-35B-A3B · Mixture of Experts (MoE) · inference-time expert scaling · fixed and dynamic Top-K routing · Token Alpha · reasoning budget · overthinking · long-context inference
+
+**繁體中文關鍵字**　本地大語言模型 · 混合專家模型 · 啟用專家數量 · 固定與動態專家路由 · 思考預算 · 過度思考（雷霆大思考） · 長上下文推論
+
 [18 figures](figures/) · [Anonymous trial metrics](results/trials.csv) · [Full matrices](results/matrices/) · [References](paper/references.bib) · [Citation](CITATION.cff) · [Rights](RIGHTS.md) · [Release notes](CHANGELOG.md)
 
 A single-machine technical report with AI-assisted analysis and review. No external peer review. The public package supports numerical reanalysis. Original prompts, model responses and inference binaries are excluded.

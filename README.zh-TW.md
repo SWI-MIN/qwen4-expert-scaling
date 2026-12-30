@@ -27,6 +27,10 @@
 - 8,192 思考預算在六組共用的 180 道題省時 40.9%，淨節省的 95.2% 來自四題。刻意挑出的六道歷史難例則從 24/36 降至 16/36。
 - 128K 與 252K 的 48 次作答皆通過，但只涵蓋六個共用題族。論文最後提出高 K 撞窗與重複續寫的待驗證假說。
 
+**繁體中文關鍵字**　本地大語言模型 · 混合專家模型 · 啟用專家數量 · 固定與動態專家路由 · 思考預算 · 過度思考（雷霆大思考） · 長上下文推論
+
+**Keywords**　Qwen4-35B-A3B · Mixture of Experts (MoE) · inference-time expert scaling · fixed and dynamic Top-K routing · Token Alpha · reasoning budget · overthinking · long-context inference
+
 [18 張圖](figures/) · [匿名逐次數值](results/trials.csv) · [完整矩陣](results/matrices/) · [文獻](paper/references.bib) · [引用](CITATION.cff) · [權利說明](RIGHTS.md) · [版本紀錄](CHANGELOG.md)
 
 單機技術研究報告，由 AI 協助統計與審閱，未經外部同儕審查。公開包支援數值重算，未提供原題、模型輸出或推論執行檔。
